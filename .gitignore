@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data files
+*.csv
+*.xlsx
+*.parquet
+*.pkl
+*.pickle
+*.jsonl
+*.zip
+*.rar
+*.7z
+
+# Model / output files
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.model
+*.joblib
+*.onnx
+outputs/
+results/
+checkpoints/
+models/
+imputation_outputs/
+
+# Secrets
+.env
+*.log
+
+# System
+.DS_Store
+Thumbs.db
